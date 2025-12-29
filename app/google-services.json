@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "122283166206",
+    "project_id": "daval-3",
+    "storage_bucket": "daval-3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122283166206:android:9008609a04896c515818af",
+        "android_client_info": {
+          "package_name": "com.example.davaleba3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4rmHqj_IVWroP9Jc7_gFh3TIuJOEEAU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
